@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "SatoshiRegular";
+  src: url("/Satoshi-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SatoshiMedium";
+  src: url("/Satoshi-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PowerGroteskBold";
+  src: url("/powergrotesk-bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ShantellSans";
+  src: url("/ShantellSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Page #1D1D1F */
+    --background: 240 3% 12%;
+    --foreground: 0 0% 99%;
+
+    /* Card = Grey Scale/90 #262626 */
+    --card: 0 0% 15%;
+    --card-foreground: 0 0% 99%;
+
+    /* Pop up #444444 */
+    --popover: 0 0% 27%;
+    --popover-foreground: 0 0% 99%;
+
+    /* Primary 500 #7FEE64 */
+    --primary: 110 81% 66%;
+    --primary-foreground: 0 0% 10%;
+
+    /* Secondary 500 #FA7854 */
+    --secondary: 11 94% 66%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 0 0% 22%;
+    --muted-foreground: 0 0% 76%;
+
+    --accent: 110 81% 66%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 9 94% 52%;
+    --destructive-foreground: 0 0% 99%;
+
+    --border: 0 0% 22%;
+    --input: 0 0% 22%;
+    --ring: 110 81% 66%;
+
+    --radius: 0.5rem;
+
+    --shadow-naf-card: 0 24px 80px -40px hsl(var(--primary) / 0.35);
+    --shadow-naf-glow: 0 0 42px hsl(var(--primary) / 0.35);
+
+    --section-bg: 0 0% 15%;
+    --page-bg: 240 3% 12%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-satoshi;
+  }
+}
